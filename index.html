@@ -1,10 +1,15 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>layers of city</title>
-<meta name="description" content="Read a new city, layer by layer.">
+<!-- Search-result title and snippet: say what the app is and which cities it
+     covers. The page itself is a map with almost no readable text, so these
+     lines are most of what a search engine gets. The static head is English
+     (the fallback UI language); app.js sets <html lang> at runtime. -->
+<title>layers of city – City maps for newcomers: transit, districts, sights</title>
+<meta name="description" content="One calm map per city, in layers: airports and stations, metro, tram and bus lines, districts, sights and everyday needs. 26 cities including Istanbul, İzmir, Rome, London, Paris, New York and Tokyo.">
+<link rel="canonical" href="https://layersofcity.com/">
 <link rel="icon" type="image/svg+xml" href="assets/brand/mark.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16.png">
@@ -12,13 +17,17 @@
 <meta name="theme-color" content="#FBF8F6">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://layersofcity.com/">
-<meta property="og:title" content="layers of city">
-<meta property="og:description" content="Read a new city, layer by layer.">
+<meta property="og:site_name" content="layers of city">
+<meta property="og:title" content="layers of city – Read a new city, layer by layer">
+<meta property="og:description" content="City maps for first-time visitors: transit, districts, sights and everyday needs. 26 cities including Istanbul, İzmir, Rome, London and Paris.">
 <meta property="og:image" content="https://layersofcity.com/assets/brand/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://layersofcity.com/assets/brand/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"layers of city","url":"https://layersofcity.com/","applicationCategory":"TravelApplication","operatingSystem":"Web","isAccessibleForFree":true,"inLanguage":["en","tr","de","fr","it","es"],"description":"City maps for first-time visitors, in layers: arrivals, transit lines, districts, sights and everyday needs."}
+</script>
 <link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
 <link rel="stylesheet" href="css/style.css?v=20261003-2">
 <!-- Cloudflare Web Analytics (cookieless). The site is served by a Worker, so
